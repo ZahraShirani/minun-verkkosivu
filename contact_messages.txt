@@ -1,0 +1,40 @@
+-----
+2025-12-04 12:55
+Nimi: Zahra
+Osoite: Neulamäki
+Puhelin: 0505149890
+Sähköposti: zahra@yahoo.com
+Viesti: cgi
+
+-----
+2025-12-04 12:56
+Nimi: Zahra
+Osoite: Neulamäki
+Puhelin: 0505149890
+Sähköposti: zahra@yahoo.com
+Viesti: hey
+
+-----
+2025-12-05 13:36
+Nimi: Sari
+Osoite: Neulamäki
+Puhelin: 0505149890
+Sähköposti: zahra@yahoo.com
+Viesti: pomo
+
+-----
+2025-12-05 14:04
+Nimi: Sari
+Osoite: Neulamäki
+Puhelin: 0505149890
+Sähköposti: zahra@yahoo.com
+Viesti: Minä olen täällä.
+
+-----
+2025-12-06 11:57
+Nimi: Sari
+Osoite: Tori
+Puhelin: 0505149898
+Sähköposti: Sari@yahoo.com
+Viesti: moi
+
